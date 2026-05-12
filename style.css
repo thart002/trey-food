@@ -78,7 +78,7 @@ z-index: 15;
 #navbarbut2{
     position: relative;
     list-style-type: none;
-    top: 35px;
+    top: 7px;
     left: 305px;
     font: bolder;
     transform: scale(150%);
@@ -232,5 +232,12 @@ left: 580px;
     display: flexbox;
     align-items: center;
     align-content: flex-end;
-
 }
+
+.ty{
+    position: relative;
+    width: 45px;
+    right: 260px;
+    top: 13px;
+} 
+
